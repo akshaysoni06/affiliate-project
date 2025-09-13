@@ -1,0 +1,5 @@
+node_module/
+dist/
+.vscode/
+.DS_Store
+*.log
